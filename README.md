@@ -19,6 +19,9 @@ I am an aspiring Computer Science student passionate about **Network Security** 
 * Deepening my understanding of **Memory Management in C**.
 * Building a **Network Traffic Analyzer** using Python and Linux raw sockets.
 * Studying for the **Network+ / Security+** certifications.
+* building a **library** project
+* learning about **CCNA**
+* building uber app for track's named **B.A.R**
 
 
 <!--
